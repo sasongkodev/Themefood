@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FROSTONIA — Frozen Food Premium</title>
+    <meta
+      name="description"
+      content="FROSTONIA — frozen food premium. Dumpling, seafood, daging dan makanan siap masak dengan cold chain -18°C, halal, tanpa pengawet."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="/css/output.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-cream text-ink font-body antialiased overflow-x-hidden">
+    <!-- ======= TOP BAR ======= -->
+    <div class="bg-ink text-frost text-xs sm:text-sm">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-4">
+        <p class="flex items-center gap-2">
+          Gratis ongkir min. belanja <strong class="text-white">Rp150rb</strong> se-Indonesia
+        </p>
+        <p class="hidden sm:flex items-center gap-2">
+          <span class="size-1.5 rounded-full bg-ice animate-pulse"></span> Pabrik & operasional 07.00 - 17.00 WIB
+        </p>
+        <a href="#kontak" class="font-semibold text-ice hover:text-white transition-colors">Hubungi Kami -&gt;</a>
+      </div>
+    </div>
+
+    <!-- ======= NAVBAR ======= -->
+    <header id="navbar" class="sticky top-0 z-50 bg-cream/80 backdrop-blur-md border-b border-ink/10">
+      <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-6 py-3.5">
+        <a href="#" class="flex items-center gap-2.5 group">
+          <span class="grid size-10 place-items-center rounded-xl bg-ink text-ice transition-transform duration-500 group-hover:rotate-180">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-5"><path d="M12 1.5l.8 2.6 2.6.8-2.6.8-.8 2.6-.8-2.6-2.6-.8 2.6-.8.8-2.6zM4 8l.9 2.7L7.6 11.6 4.9 12.4 4 15.1l-.9-2.7-2.7-.8 2.7-.9L4 8zm16 0l.9 2.7 2.7.9-2.7.8-.9 2.7-.9-2.7-2.7-.8 2.7-.9L20 8zM12 9.5l.9 2.9 2.9.9-2.9.9-.9 2.9-.9-2.9-2.9-.9 2.9-.9.9-2.9zM5.5 16.5l.8 2.3 2.3.8-2.3.8-.8 2.3-.8-2.3-2.3-.8 2.3-.8.8-2.3zm13 0l.8 2.3 2.3.8-2.3.8-.8 2.3-.8-2.3-2.3-.8 2.3-.8.8-2.3z"/></svg>
+          </span>
+          <span class="font-display text-2xl font-extrabold tracking-tight leading-none">FROST<span class="text-ember">ONIA</span></span>
+        </a>
+
+        <ul class="hidden lg:flex items-center gap-8 font-medium text-[15px]">
+          <li><a href="#" class="text-ink border-b-2 border-ember pb-1">Beranda</a></li>
+          <li><a href="#katalog" class="hover:text-ember transition-colors">Katalog</a></li>
+          <li><a href="#kategori" class="hover:text-ember transition-colors">Kategori</a></li>
+          <li><a href="#tentang" class="hover:text-ember transition-colors">Tentang</a></li>
+          <li><a href="#testimoni" class="hover:text-ember transition-colors">Testimoni</a></li>
+          <li><a href="#kontak" class="hover:text-ember transition-colors">Kontak</a></li>
+        </ul>
+
+        <div class="flex items-center gap-3">
+          <button aria-label="Cari" class="grid size-10 place-items-center rounded-full border border-ink/15 hover:bg-ink hover:text-ice transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-4.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+          </button>
+          <button aria-label="Keranjang" class="relative grid size-10 place-items-center rounded-full border border-ink/15 hover:bg-ink hover:text-ice transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-4.5"><path d="M6 7h12l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.4a1.6 1.6 0 0 1-1.6-1.8L6 7Z" stroke-linejoin="round"/><path d="M9 10V6a3 3 0 0 1 6 0v4" stroke-linecap="round"/></svg>
+            <span class="absolute -top-1 -right-1 grid size-4.5 place-items-center rounded-full bg-ember text-white text-[10px] font-bold">3</span>
+          </button>
+          <a href="#katalog" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-ember px-5 py-2.5 text-sm font-bold text-white hover:bg-ink hover:text-ice transition-all">
+            Pesan Sekarang
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="size-4"><path d="M5 12h14m-6-6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button id="navToggle" aria-label="Menu" class="lg:hidden grid size-10 place-items-center rounded-full border border-ink/15">
+            <svg id="iconOpen" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+            <svg id="iconClose" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5 hidden"><path d="M6 6l12 12M18 6 6 18" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </nav>
+
+      <div id="mobileMenu" class="lg:hidden hidden border-t border-ink/10 bg-cream px-4 pb-5 pt-3">
+        <ul class="space-y-1 font-medium">
+          <li><a href="#" class="block rounded-lg px-3 py-2 hover:bg-ice/15">Beranda</a></li>
+          <li><a href="#katalog" class="block rounded-lg px-3 py-2 hover:bg-ice/15">Katalog</a></li>
+          <li><a href="#kategori" class="block rounded-lg px-3 py-2 hover:bg-ice/15">Kategori</a></li>
+          <li><a href="#tentang" class="block rounded-lg px-3 py-2 hover:bg-ice/15">Tentang</a></li>
+          <li><a href="#testimoni" class="block rounded-lg px-3 py-2 hover:bg-ice/15">Testimoni</a></li>
+          <li><a href="#kontak" class="block rounded-lg px-3 py-2 hover:bg-ice/15">Kontak</a></li>
+        </ul>
+      </div>
+    </header>
+    <!-- ======= HERO CAROUSEL ======= -->
+    <section id="beranda" class="relative overflow-hidden">
+      <div class="relative h-[640px] sm:h-[680px] lg:h-[720px]" data-carousel>
+
+        <!-- SLIDE 1 -->
+        <article class="panel is-active bg-ink">
+          <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1800&auto=format&fit=crop" alt="" class="size-full object-cover opacity-30" />
+            <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/30"></div>
+          </div>
+          <div class="absolute left-6 top-6 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-ink/40 px-3 py-1 text-xs font-semibold tracking-wide text-frost backdrop-blur">
+            <span class="text-ice">&#10052;</span> COLD CHAIN <span class="text-ice">-18&deg;C</span>
+          </div>
+          <div class="relative mx-auto grid h-full max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+            <div class="max-w-xl pt-16 pb-10">
+              <p class="anim anim-1 mb-5 inline-flex items-center gap-2 rounded-full border border-ice/40 bg-ice/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-ice">#1 Frozen Food Lokal</p>
+              <h1 class="anim anim-2 font-display text-[42px] leading-[0.95] font-extrabold tracking-tight text-cream sm:text-6xl lg:text-[64px]">
+                Beku. Tapi<br />Bikin <span class="relative text-ember">Nagih<svg class="absolute -bottom-2 left-0 w-full" viewBox="0 0 220 12" fill="none"><path d="M3 9c50-7 125-7 214-4" stroke="#ff6a3d" stroke-width="5" stroke-linecap="round"/></svg></span>.
+              </h1>
+              <p class="anim anim-3 mt-6 max-w-md text-base text-frost/80 sm:text-lg">
+                Dumpling, seafood dan daging pilihan yang dibekukan dalam
+                <strong class="text-white">4 jam setelah proses</strong>. Rasa restoran, tersimpan rapi di freezer-mu.
+              </p>
+              <div class="anim anim-4 mt-8 flex flex-wrap items-center gap-3">
+                <a href="#katalog" class="inline-flex items-center gap-2 rounded-full bg-ember px-7 py-3.5 font-bold text-white hover:bg-ice hover:text-ink transition-all">Lihat Katalog</a>
+                <a href="#tentang" class="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-3.5 font-semibold text-cream hover:border-ice hover:text-ice transition-colors">Kenapa Kami</a>
+              </div>
+              <div class="anim anim-5 mt-10 flex items-center gap-6">
+                <div>
+                  <p class="font-display text-2xl font-extrabold text-cream">75rb+</p>
+                  <p class="text-xs text-frost/60">Pelanggan puas</p>
+                </div>
+                <span class="h-8 w-px bg-white/15"></span>
+                <div>
+                  <p class="font-display text-2xl font-extrabold text-cream">120+</p>
+                  <p class="text-xs text-frost/60">Varian produk</p>
+                </div>
+                <span class="h-8 w-px bg-white/15"></span>
+                <div class="flex items-center gap-1 text-ember">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-4"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2z"/></svg>
+                  <p class="font-display text-2xl font-extrabold text-cream">4.9</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="anim anim-3 relative hidden lg:block">
+              <div class="relative mx-auto max-w-md">
+                <svg class="absolute -top-14 -left-10 size-32 text-ice/25 animate-spin-slow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5l.8 2.6 2.6.8-2.6.8-.8 2.6-.8-2.6-2.6-.8 2.6-.8.8-2.6zM4 8l.9 2.7L7.6 11.6 4.9 12.4 4 15.1l-.9-2.7-2.7-.8 2.7-.9L4 8zm16 0l.9 2.7 2.7.9-2.7.8-.9 2.7-.9-2.7-2.7-.8 2.7-.9L20 8zM12 9.5l.9 2.9 2.9.9-2.9.9-.9 2.9-.9-2.9-2.9-.9 2.9-.9.9-2.9zM5.5 16.5l.8 2.3 2.3.8-2.3.8-.8 2.3-.8-2.3-2.3-.8 2.3-.8.8-2.3zm13 0l.8 2.3 2.3.8-2.3.8-.8 2.3-.8-2.3-2.3-.8 2.3-.8.8-2.3z"/></svg>
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1000&auto=format&fit=crop" alt="Hidangan beku premium" class="aspect-[4/5] w-full rounded-[2rem] object-cover ring-1 ring-white/20" />
+                <div class="absolute -bottom-6 -left-8 flex items-center gap-3 rounded-2xl bg-cream px-5 py-4 text-ink shadow-soft">
+                  <span class="grid size-11 place-items-center rounded-xl bg-ember text-white"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5"><path d="M5 17h14M12 3v18M3 12h18" stroke-linecap="round"/></svg></span>
+                  <div>
+                    <p class="font-display text-lg font-extrabold">Beku Instan</p>
+                    <p class="text-xs text-ink/60">Nutrisi tetap terjaga</p>
+                  </div>
+                </div>
+                <div class="absolute -top-5 right-6 animate-float rounded-full bg-frost px-4 py-2 text-sm font-bold text-ink shadow-card">Rp0 ongkir, sis!</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 2 -->
+        <article class="panel bg-cobalt">
+          <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=1800&auto=format&fit=crop" alt="" class="size-full object-cover opacity-25" />
+            <div class="absolute inset-0 bg-gradient-to-r from-cobalt via-cobalt/85 to-cobalt/25"></div>
+          </div>
+          <div class="relative mx-auto grid h-full max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+            <div class="max-w-xl pt-16 pb-10">
+              <p class="anim anim-1 mb-5 inline-flex items-center gap-2 rounded-full border border-ice/40 bg-ice/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-ice">Siap Masak - Cepat</p>
+              <h1 class="anim anim-2 font-display text-[42px] leading-[0.95] font-extrabold tracking-tight text-cream sm:text-6xl lg:text-[64px]">
+                Menu Restoran,<br />Selesai <span class="text-ice">10 Menit</span>.
+              </h1>
+              <p class="anim anim-3 mt-6 max-w-md text-base text-frost/80 sm:text-lg">
+                Tinggal panaskan, tanpa ribet. Porsi keluarga dengan bumbu rahasia chef yang sudah teruji di <strong class="text-white">47 gerai</strong>.
+              </p>
+              <div class="anim anim-4 mt-8 flex flex-wrap items-center gap-3">
+                <a href="#katalog" class="inline-flex items-center gap-2 rounded-full bg-ice px-7 py-3.5 font-bold text-ink hover:bg-cream transition-all">Jelajahi Menu Cepat</a>
+                <a href="#kategori" class="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-3.5 font-semibold text-cream hover:border-ice hover:text-ice transition-colors">Lihat Kategori</a>
+              </div>
+            </div>
+            <div class="anim anim-3 relative hidden lg:block">
+              <div class="relative mx-auto max-w-md">
+                <div class="absolute -inset-6 rounded-[3rem] bg-ice/10 blur-2xl"></div>
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=1000&auto=format&fit=crop" alt="Hidangan siap masak" class="aspect-[4/5] w-full rounded-[2rem] object-cover ring-1 ring-white/20" />
+                <div class="absolute -bottom-6 -right-8 grid gap-3 rounded-2xl bg-cream px-5 py-4 text-ink shadow-soft">
+                  <p class="flex items-center gap-2 text-sm font-bold"><span class="grid size-7 place-items-center rounded-full bg-sage text-leaf">&#10003;</span> Tanpa pengawet</p>
+                  <p class="flex items-center gap-2 text-sm font-bold"><span class="grid size-7 place-items-center rounded-full bg-sage text-leaf">&#10003;</span> Bumbu sudah jadi</p>
+                  <p class="flex items-center gap-2 text-sm font-bold"><span class="grid size-7 place-items-center rounded-full bg-sage text-leaf">&#10003;</span> Halal MUI</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SLIDE 3 -->
+        <article class="panel bg-frost">
+          <div class="absolute inset-0 opacity-70">
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=1800&auto=format&fit=crop" alt="" class="size-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-r from-frost via-frost/80 to-frost/45"></div>
+          </div>
+          <div class="relative mx-auto grid h-full max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+            <div class="max-w-xl pt-16 pb-10">
+              <p class="anim anim-1 mb-5 inline-flex items-center gap-2 rounded-full border border-ember/40 bg-ember/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-ember">Stok Serba Ada</p>
+              <h1 class="anim anim-2 font-display text-[42px] leading-[0.95] font-extrabold tracking-tight text-ink sm:text-6xl lg:text-[64px]">
+                Malem Minggu<br />Selalu Ada <span class="text-ember">Stok</span>.
+              </h1>
+              <p class="anim anim-3 mt-6 max-w-md text-base text-ink/70 sm:text-lg">
+                Dari camilan mulut kering sampai lauk pemberhentian drama - semuanya siap di freezer. <strong class="text-ink">Repacking 1-2 kali seminggu</strong> biar selalu fresh.
+              </p>
+              <div class="anim anim-4 mt-8 flex flex-wrap items-center gap-3">
+                <a href="#katalog" class="inline-flex items-center gap-2 rounded-full bg-ink px-7 py-3.5 font-bold text-frost hover:bg-ember hover:text-white transition-all">Stock Sekarang</a>
+                <a href="#testimoni" class="inline-flex items-center gap-2 rounded-full border border-ink/25 px-7 py-3.5 font-semibold text-ink hover:border-ember hover:text-ember transition-colors">Cerita Pelanggan</a>
+              </div>
+            </div>
+            <div class="anim anim-3 relative hidden lg:block">
+              <div class="relative mx-auto max-w-md">
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=1000&auto=format&fit=crop" alt="Dimsum pilihan" class="aspect-[4/5] w-full rounded-[2rem] object-cover ring-1 ring-white/60" />
+                <div class="absolute -top-6 -right-6 rotate-6 rounded-2xl bg-ember px-5 py-3 text-white shadow-card">
+                  <p class="font-display text-xl font-extrabold leading-none">BIG DEAL</p>
+                  <p class="text-xs opacity-80">Hemat s.d. 40% akhir pekan</p>
+                </div>
+                <div class="absolute -bottom-6 left-6 animate-float rounded-full bg-white px-5 py-2.5 text-sm font-bold text-ink shadow-card">Dimsum 500g - Rp38rb</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CONTROLS -->
+        <div class="absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 items-center gap-3 lg:bottom-auto lg:left-8 lg:top-1/2 lg:-translate-y-1/2 lg:translate-x-0">
+          <button data-carousel-prev aria-label="Sebelumnya" class="grid size-11 place-items-center rounded-full border border-white/25 bg-cream/10 text-cream backdrop-blur hover:border-ember hover:bg-ember transition-all">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="size-5"><path d="M15 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button data-carousel-next aria-label="Berikutnya" class="grid size-11 place-items-center rounded-full border border-white/25 bg-cream/10 text-cream backdrop-blur hover:border-ember hover:bg-ember transition-all">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="size-5"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+        <div class="absolute left-1/2 top-6 z-20 -translate-x-1/2 font-display text-sm font-bold tracking-[0.3em] text-cream lg:left-auto lg:right-8 lg:translate-x-0" data-carousel-counter>01 / 03</div>
+
+        <div class="absolute bottom-5 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2">
+          <button data-carousel-dot data-index="0" class="carousel-dot is-active size-2.5 rounded-full bg-cream/40"></button>
+          <button data-carousel-dot data-index="1" class="carousel-dot size-2.5 rounded-full bg-cream/40"></button>
+          <button data-carousel-dot data-index="2" class="carousel-dot size-2.5 rounded-full bg-cream/40"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= MARQUEE ======= -->
+    <div class="select-none overflow-hidden border-y border-ink/10 bg-ink py-4">
+      <div class="marquee-track flex w-max items-center gap-8">
+        <div class="flex items-center gap-8 whitespace-nowrap font-display text-xl font-bold text-frost sm:text-2xl">
+          <span>DIMSUM & DUMPLING</span><span class="text-ice">&#10052;</span>
+          <span>SEAFOOD BEKU</span><span class="text-ice">&#10052;</span>
+          <span>DAGING PREMIUM</span><span class="text-ice">&#10052;</span>
+          <span>READY TO COOK</span><span class="text-ice">&#10052;</span>
+          <span>DESSERT & BUAH</span><span class="text-ice">&#10052;</span>
+          <span>SAYURAN BEKU</span><span class="text-ice">&#10052;</span>
+        </div>
+        <div class="flex items-center gap-8 whitespace-nowrap font-display text-xl font-bold text-frost sm:text-2xl" aria-hidden="true">
+          <span>DIMSUM & DUMPLING</span><span class="text-ice">&#10052;</span>
+          <span>SEAFOOD BEKU</span><span class="text-ice">&#10052;</span>
+          <span>DAGING PREMIUM</span><span class="text-ice">&#10052;</span>
+          <span>READY TO COOK</span><span class="text-ice">&#10052;</span>
+          <span>DESSERT & BUAH</span><span class="text-ice">&#10052;</span>
+          <span>SAYURAN BEKU</span><span class="text-ice">&#10052;</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= KATEGORI ======= -->
+    <section id="kategori" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+      <div class="reveal mb-12 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-ice/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-ink/70">Kategori</p>
+          <h2 class="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">Kelompok <span class="text-ember">Kelengkapan</span></h2>
+        </div>
+        <a href="#" class="group inline-flex items-center gap-2 font-bold text-ink hover:text-ember transition-colors">Semua Kategori <span class="grid size-8 place-items-center rounded-full border border-ink/20 transition-all group-hover:border-ember group-hover:bg-ember group-hover:text-white">-&gt;</span></a>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
+        <a href="#" class="reveal group relative overflow-hidden rounded-3xl lg:row-span-2">
+          <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=900&auto=format&fit=crop" alt="Kategori Dimsum & Dumpling" class="h-64 w-full object-cover transition-transform duration-700 group-hover:scale-110 lg:h-full lg:min-h-[560px]" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-cream">
+            <p class="mb-1 text-xs font-semibold uppercase tracking-widest text-ice">Best Seller</p>
+            <h3 class="font-display text-2xl font-extrabold lg:text-3xl">Dimsum & Dumpling</h3>
+            <p class="mt-1 text-sm text-cream/70">24 varian, kulit tipis kenyal</p>
+          </div>
+        </a>
+
+        <a href="#" class="reveal group relative overflow-hidden rounded-3xl" style="--reveal-delay:80ms">
+          <img src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?q=80&w=900&auto=format&fit=crop" alt="Kategori Seafood Beku" class="h-56 w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent"></div>
+          <div class="absolute bottom-0 p-5 text-cream">
+            <h3 class="font-display text-xl font-extrabold">Frozen Seafood</h3>
+            <p class="mt-0.5 text-xs text-cream/70">Udang, sotong, ikan fillet</p>
+          </div>
+        </a>
+
+        <a href="#" class="reveal group relative overflow-hidden rounded-3xl" style="--reveal-delay:160ms">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=900&auto=format&fit=crop" alt="Kategori Daging Premium" class="h-56 w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent"></div>
+          <div class="absolute bottom-0 p-5 text-cream">
+            <h3 class="font-display text-xl font-extrabold">Daging Premium</h3>
+            <p class="mt-0.5 text-xs text-cream/70">Sapi, ayam, kambing pilihan</p>
+          </div>
+        </a>
+
+        <a href="#" class="reveal group relative overflow-hidden rounded-3xl">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=900&auto=format&fit=crop" alt="Kategori Ready-to-Cook" class="h-56 w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent"></div>
+          <div class="absolute bottom-0 p-5 text-cream">
+            <h3 class="font-display text-xl font-extrabold">Ready-to-Cook</h3>
+            <p class="mt-0.5 text-xs text-cream/70">Tinggal panaskan, selesai</p>
+          </div>
+        </a>
+
+        <a href="#" class="reveal group relative overflow-hidden rounded-3xl" style="--reveal-delay:80ms">
+          <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=900&auto=format&fit=crop" alt="Kategori Dessert & Buah Beku" class="h-56 w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent"></div>
+          <div class="absolute bottom-0 p-5 text-cream">
+            <h3 class="font-display text-xl font-extrabold">Dessert & Buah</h3>
+            <p class="mt-0.5 text-xs text-cream/70">Es krim, buah beku, roti</p>
+          </div>
+        </a>
+
+        <a href="#" class="reveal grid h-full place-items-center rounded-3xl border-2 border-dashed border-ink/20 text-center transition-colors hover:border-ice hover:bg-ice/10" style="--reveal-delay:160ms">
+          <div class="p-6">
+            <span class="mx-auto grid size-12 place-items-center rounded-full bg-ink text-ice">+</span>
+            <p class="mt-3 font-display text-lg font-extrabold">Pas lagi kumpul<br />di Kulkas</p>
+            <p class="mt-1 text-xs text-ink/60">Resep & ide masak</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ======= KATALOG ======= -->
+    <section id="katalog" class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+        <div class="reveal mb-12 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-ember/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-ember">Katalog</p>
+            <h2 class="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">Paling <span class="text-ice">Diburu</span> Minggu Ini</h2>
+          </div>
+          <div class="flex items-center gap-2 text-sm font-bold">
+            <button aria-label="Sebelumnya" class="grid size-9 place-items-center rounded-full border border-ink/15 text-ink hover:bg-ink hover:text-frost transition-colors">&lt;</button>
+            <button aria-label="Berikutnya" class="grid size-9 place-items-center rounded-full bg-ink text-frost hover:bg-ember hover:text-white transition-colors">&gt;</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Produk 1 -->
+          <article class="reveal group flex flex-col rounded-3xl border border-ink/10 bg-cream p-4 pb-5 transition-all duration-300 hover:-translate-y-2 hover:shadow-card">
+            <div class="relative overflow-hidden rounded-2xl">
+              <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600&auto=format&fit=crop" alt="Dimsum Ayam Udang 500g" class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              <span class="absolute left-3 top-3 rounded-full bg-ember px-3 py-1 text-[11px] font-bold text-white">Best Seller</span>
+              <button aria-label="Tambah ke keranjang" class="absolute bottom-3 right-3 grid size-10 translate-y-2 place-items-center rounded-full bg-ink text-frost opacity-0 shadow-soft transition-all duration-300 hover:bg-ember hover:text-white group-hover:translate-y-0 group-hover:opacity-100">+</button>
+            </div>
+            <div class="flex flex-1 flex-col pt-4">
+              <p class="mb-1 flex items-center gap-1 text-xs font-semibold text-ink/50"><span class="text-amber-500">&#9733;</span> 4.9 <span class="text-ink/30">-</span> 2rb+ terjual</p>
+              <h3 class="font-display text-lg font-extrabold leading-snug">Dimsum Ayam Udang</h3>
+              <p class="mt-0.5 text-xs text-ink/50">500 g - 20 pcs - Halal MUI</p>
+              <div class="mt-3 flex items-end justify-between pt-1">
+                <div>
+                  <p class="text-xs text-ink/40 line-through">Rp45.000</p>
+                  <p class="font-display text-xl font-extrabold text-ink">Rp38.000</p>
+                </div>
+                <span class="rounded-full bg-sage px-2.5 py-1 text-[11px] font-bold text-leaf">Hemat 16%</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produk 2 -->
+          <article class="reveal group flex flex-col rounded-3xl border border-ink/10 bg-cream p-4 pb-5 transition-all duration-300 hover:-translate-y-2 hover:shadow-card" style="--reveal-delay:90ms">
+            <div class="relative overflow-hidden rounded-2xl">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600&auto=format&fit=crop" alt="Beef Smash Patty 4 pcs" class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              <span class="absolute left-3 top-3 rounded-full bg-ice px-3 py-1 text-[11px] font-bold text-ink">New</span>
+              <button aria-label="Tambah ke keranjang" class="absolute bottom-3 right-3 grid size-10 translate-y-2 place-items-center rounded-full bg-ink text-frost opacity-0 shadow-soft transition-all duration-300 hover:bg-ember hover:text-white group-hover:translate-y-0 group-hover:opacity-100">+</button>
+            </div>
+            <div class="flex flex-1 flex-col pt-4">
+              <p class="mb-1 flex items-center gap-1 text-xs font-semibold text-ink/50"><span class="text-amber-500">&#9733;</span> 4.8 <span class="text-ink/30">-</span> 890 terjual</p>
+              <h3 class="font-display text-lg font-extrabold leading-snug">Beef Smash Patty</h3>
+              <p class="mt-0.5 text-xs text-ink/50">4 pcs - 480 g - 100% daging sapi</p>
+              <div class="mt-3 flex items-end justify-between pt-1">
+                <div>
+                  <p class="text-xs text-ink/40 line-through">Rp58.000</p>
+                  <p class="font-display text-xl font-extrabold text-ink">Rp52.000</p>
+                </div>
+                <span class="rounded-full bg-sage px-2.5 py-1 text-[11px] font-bold text-leaf">Hemat 10%</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produk 3 -->
+          <article class="reveal group flex flex-col rounded-3xl border border-ink/10 bg-cream p-4 pb-5 transition-all duration-300 hover:-translate-y-2 hover:shadow-card" style="--reveal-delay:180ms">
+            <div class="relative overflow-hidden rounded-2xl">
+              <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=600&auto=format&fit=crop" alt="Pizza Tuna Melt 12 inci" class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              <span class="absolute left-3 top-3 rounded-full bg-ember px-3 py-1 text-[11px] font-bold text-white">Hot</span>
+              <button aria-label="Tambah ke keranjang" class="absolute bottom-3 right-3 grid size-10 translate-y-2 place-items-center rounded-full bg-ink text-frost opacity-0 shadow-soft transition-all duration-300 hover:bg-ember hover:text-white group-hover:translate-y-0 group-hover:opacity-100">+</button>
+            </div>
+            <div class="flex flex-1 flex-col pt-4">
+              <p class="mb-1 flex items-center gap-1 text-xs font-semibold text-ink/50"><span class="text-amber-500">&#9733;</span> 4.7 <span class="text-ink/30">-</span> 1,2rb terjual</p>
+              <h3 class="font-display text-lg font-extrabold leading-snug">Pizza Tuna Melt</h3>
+              <p class="mt-0.5 text-xs text-ink/50">12 inci - 400 g - Cheese topping</p>
+              <div class="mt-3 flex items-end justify-between pt-1">
+                <div>
+                  <p class="text-xs text-ink/40 line-through">Rp52.000</p>
+                  <p class="font-display text-xl font-extrabold text-ink">Rp45.000</p>
+                </div>
+                <span class="rounded-full bg-sage px-2.5 py-1 text-[11px] font-bold text-leaf">Best Deal</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produk 4 -->
+          <article class="reveal group flex flex-col rounded-3xl border border-ink/10 bg-cream p-4 pb-5 transition-all duration-300 hover:-translate-y-2 hover:shadow-card" style="--reveal-delay:270ms">
+            <div class="relative overflow-hidden rounded-2xl">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=600&auto=format&fit=crop" alt="Berry Mix Beku 250g" class="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+              <span class="absolute left-3 top-3 rounded-full bg-sage px-3 py-1 text-[11px] font-bold text-leaf">Healthy</span>
+              <button aria-label="Tambah ke keranjang" class="absolute bottom-3 right-3 grid size-10 translate-y-2 place-items-center rounded-full bg-ink text-frost opacity-0 shadow-soft transition-all duration-300 hover:bg-ember hover:text-white group-hover:translate-y-0 group-hover:opacity-100">+</button>
+            </div>
+            <div class="flex flex-1 flex-col pt-4">
+              <p class="mb-1 flex items-center gap-1 text-xs font-semibold text-ink/50"><span class="text-amber-500">&#9733;</span> 4.9 <span class="text-ink/30">-</span> 640 terjual</p>
+              <h3 class="font-display text-lg font-extrabold leading-snug">Berry Mix Beku</h3>
+              <p class="mt-0.5 text-xs text-ink/50">250 g - Strawberry, blueberry, raspberry</p>
+              <div class="mt-3 flex items-end justify-between pt-1">
+                <div>
+                  <p class="text-xs text-ink/40 line-through">Rp42.000</p>
+                  <p class="font-display text-xl font-extrabold text-ink">Rp36.000</p>
+                </div>
+                <span class="rounded-full bg-sage px-2.5 py-1 text-[11px] font-bold text-leaf">Hemat 14%</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="reveal mt-12 text-center">
+          <a href="#" class="inline-flex items-center gap-2 rounded-full bg-ink px-8 py-4 font-bold text-frost shadow-soft hover:bg-ember hover:text-white transition-all">Muat Lebih Banyak (+36 Produk)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= TENTANG / COLD CHAIN ======= -->
+    <section id="tentang" class="bg-ink text-cream">
+      <div class="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+        <div class="grid items-center gap-14 lg:grid-cols-2">
+          <div class="relative">
+            <div class="reveal overflow-hidden rounded-[2rem]">
+              <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=1200&auto=format&fit=crop" alt="Tim produksi FROSTONIA" class="aspect-[4/3] w-full object-cover" />
+            </div>
+            <div class="reveal absolute -bottom-8 -right-4 w-56 overflow-hidden rounded-2xl border-4 border-ink sm:-right-8" style="--reveal-delay:200ms">
+              <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=600&auto=format&fit=crop" alt="Bahan segar" class="aspect-square w-full object-cover" />
+            </div>
+            <div class="absolute -left-4 top-8 -rotate-3 rounded-2xl bg-ice px-5 py-3 text-ink shadow-card sm:-left-6">
+              <p class="font-display text-2xl font-extrabold leading-none">-18&deg;C</p>
+              <p class="text-xs font-semibold">konsisten di rantai dingin</p>
+            </div>
+          </div>
+
+          <div class="pt-6 lg:pt-0">
+            <p class="reveal mb-3 inline-flex items-center gap-2 rounded-full border border-ice/30 bg-ice/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-ice">Tentang FROSTONIA</p>
+            <h2 class="reveal font-display text-4xl font-extrabold tracking-tight sm:text-5xl" style="--reveal-delay:80ms">Dari Pabrik ke Pintu,<br /><span class="text-ice">Tanpa Jeda Dingin</span></h2>
+            <p class="reveal mt-6 max-w-lg text-cream/70" style="--reveal-delay:160ms">
+              Berdiri sejak 2016 di Bandung, kami memproses bahan segar dari pemasok lokal setiap pagi lalu membekukannya cepat - biar nutrisi dan rasa tetap persis saat dipanen. Semua dikawal cold truck dan box berinsulasi hingga sampai ke tanganmu.
+            </p>
+
+            <ul class="mt-8 space-y-4">
+              <li class="reveal flex items-start gap-4" style="--reveal-delay:200ms">
+                <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-ice/15 text-ice"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5"><path d="M5 17h14M12 3v18M3 12h18" stroke-linecap="round"/></svg></span>
+                <div><h3 class="font-display text-lg font-extrabold">Teknologi IQF</h3><p class="text-sm text-cream/60">Beku instan per butir, tidak lengket satu sama lain.</p></div>
+              </li>
+              <li class="reveal flex items-start gap-4" style="--reveal-delay:260ms">
+                <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-ember/15 text-ember"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z" stroke-linejoin="round"/></svg></span>
+                <div><h3 class="font-display text-lg font-extrabold">Sertifikat Halal MUI</h3><p class="text-sm text-cream/60">Semua lini produksi diaudit berkala, tanpa pengawet.</p></div>
+              </li>
+              <li class="reveal flex items-start gap-4" style="--reveal-delay:320ms">
+                <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-frost/15 text-frost"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-5"><path d="M12 3v18M3 12h18M5 7a8.4 8.4 0 0 1 14 0M19 17a8.4 8.4 0 0 1-14 0" stroke-linecap="round"/></svg></span>
+                <div><h3 class="font-display text-lg font-extrabold">Kurir Pembeku</h3><p class="text-sm text-cream/60">Box berinsulasi tetap -15&deg;C sampai 8 jam perjalanan.</p></div>
+              </li>
+            </ul>
+
+            <div class="reveal mt-10 grid grid-cols-3 gap-4 border-t border-white/10 pt-8" style="--reveal-delay:380ms">
+              <div><p class="font-display text-3xl font-extrabold text-ice sm:text-4xl">120+</p><p class="mt-1 text-xs text-cream/60 sm:text-sm">Produk aktif</p></div>
+              <div><p class="font-display text-3xl font-extrabold text-ice sm:text-4xl">50K+</p><p class="mt-1 text-xs text-cream/60 sm:text-sm">Pelanggan setia</p></div>
+              <div><p class="font-display text-3xl font-extrabold text-ice sm:text-4xl">98.7%</p><p class="mt-1 text-xs text-cream/60 sm:text-sm">Tepat waktu</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= TESTIMONI ======= -->
+    <section id="testimoni" class="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8">
+      <div class="reveal mb-12 text-center">
+        <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-ice/15 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-ink/70">Testimoni</p>
+        <h2 class="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">Kata Mereka yang <span class="text-ember">Freezer-nya</span> Isi kami</h2>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <figure class="reveal relative rounded-3xl border border-ink/10 bg-white p-7 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card">
+          <span class="absolute -top-5 left-7 grid size-10 place-items-center rounded-full bg-ember font-display text-2xl font-extrabold text-white">&quot;</span>
+          <div class="mb-4 flex gap-0.5 text-amber-500">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="text-[15px] leading-relaxed text-ink/80">
+            &quot;Dimsumnya juara. Beku tapi pas dikukus masih lembut, kulitnya tidak tebal. Pemesanan jam 9 malam, besok pagi sudah sampai. Packing-nya rapi banget.&quot;
+          </blockquote>
+          <figcaption class="mt-6 flex items-center gap-3 border-t border-ink/10 pt-5">
+            <span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-ice to-cobalt font-display font-extrabold text-white">RA</span>
+            <div><p class="font-display font-extrabold">Rani Amalia</p><p class="text-xs text-ink/50">Ibu rumah tangga - Bekasi</p></div>
+          </figcaption>
+        </figure>
+
+        <figure class="reveal relative rounded-3xl border border-ink/10 bg-white p-7 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card" style="--reveal-delay:100ms">
+          <span class="absolute -top-5 left-7 grid size-10 place-items-center rounded-full bg-ice font-display text-2xl font-extrabold text-white">&quot;</span>
+          <div class="mb-4 flex gap-0.5 text-amber-500">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="text-[15px] leading-relaxed text-ink/80">
+            &quot;Kantor kami langganan bulanan untuk snack pantry. Variasinya banyak dan selalu fresh. Freezer stock di rapat tiap Jumat jadi rebutan antar divisi. 10/10.&quot;
+          </blockquote>
+          <figcaption class="mt-6 flex items-center gap-3 border-t border-ink/10 pt-5">
+            <span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-ember to-amber-600 font-display font-extrabold text-white">DP</span>
+            <div><p class="font-display font-extrabold">Dani Pratama</p><p class="text-xs text-ink/50">HR - Startup Jakarta</p></div>
+          </figcaption>
+        </figure>
+
+        <figure class="reveal relative rounded-3xl border border-ink/10 bg-white p-7 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card" style="--reveal-delay:200ms">
+          <span class="absolute -top-5 left-7 grid size-10 place-items-center rounded-full bg-ink font-display text-2xl font-extrabold text-frost">&quot;</span>
+          <div class="mb-4 flex gap-0.5 text-amber-500">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="text-[15px] leading-relaxed text-ink/80">
+            &quot;Saya punya kafe kecil dan ada cold room, jadi beli grosir per minggu. Konsistensi ukuran udang dan dagingnya bikin porsi tetap terstandar. Lega.&quot;
+          </blockquote>
+          <figcaption class="mt-6 flex items-center gap-3 border-t border-ink/10 pt-5">
+            <span class="grid size-11 place-items-center rounded-full bg-gradient-to-br from-leaf to-sage font-display font-extrabold text-white">SF</span>
+            <div><p class="font-display font-extrabold">Sari Fitriani</p><p class="text-xs text-ink/50">Owner kafe - Bandung</p></div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ======= NEWSLETTER CTA ======= -->
+    <section class="px-4 pb-20 sm:px-6 lg:px-8">
+      <div class="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-ember to-[#ff8f5e] px-6 py-16 text-white sm:px-12 lg:px-16">
+        <svg class="pointer-events-none absolute -right-10 -top-10 size-64 animate-spin-slow text-white/10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5l.8 2.6 2.6.8-2.6.8-.8 2.6-.8-2.6-2.6-.8 2.6-.8.8-2.6zM4 8l.9 2.7L7.6 11.6 4.9 12.4 4 15.1l-.9-2.7-2.7-.8 2.7-.9L4 8zm16 0l.9 2.7 2.7.9-2.7.8-.9 2.7-.9-2.7-2.7-.8 2.7-.9L20 8zM12 9.5l.9 2.9 2.9.9-2.9.9-.9 2.9-.9-2.9-2.9-.9 2.9-.9.9-2.9zM5.5 16.5l.8 2.3 2.3.8-2.3.8-.8 2.3-.8-2.3-2.3-.8 2.3-.8.8-2.3zm13 0l.8 2.3 2.3.8-2.3.8-.8 2.3-.8-2.3-2.3-.8 2.3-.8.8-2.3z"/></svg>
+        <div class="relative grid items-center gap-8 lg:grid-cols-2">
+          <div>
+            <h2 class="font-display text-3xl font-extrabold tracking-tight sm:text-5xl">Dapet <u class="decoration-white/50">diskon 15%</u><br />di order pertama?</h2>
+            <p class="mt-4 max-w-md text-white/85">Langganan daftar menu mingguan, resep dadakan, dan kode voucher. Tanpa spam, kami janji cuma promo yang masuk akal.</p>
+          </div>
+          <form class="flex flex-col gap-3 sm:flex-row">
+            <input type="email" required placeholder="Email kamu..." class="w-full flex-1 rounded-full border-2 border-white/30 bg-white/15 px-6 py-4 text-white outline-none backdrop-blur transition-colors placeholder:text-white/60 focus:border-white focus:bg-white/25" />
+            <button type="submit" class="whitespace-nowrap rounded-full bg-ink px-8 py-4 font-bold text-frost transition-all hover:bg-cream hover:text-ink">Klaim Voucher</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer id="kontak" class="bg-ink text-cream">
+      <div class="mx-auto max-w-7xl px-4 pb-10 pt-16 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr]">
+          <div>
+            <a href="#" class="flex items-center gap-2.5">
+              <span class="grid size-10 place-items-center rounded-xl bg-frost text-ink">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-5"><path d="M12 1.5l.8 2.6 2.6.8-2.6.8-.8 2.6-.8-2.6-2.6-.8 2.6-.8.8-2.6zM4 8l.9 2.7L7.6 11.6 4.9 12.4 4 15.1l-.9-2.7-2.7-.8 2.7-.9L4 8zm16 0l.9 2.7 2.7.9-2.7.8-.9 2.7-.9-2.7-2.7-.8 2.7-.9L20 8zM12 9.5l.9 2.9 2.9.9-2.9.9-.9 2.9-.9-2.9-2.9-.9 2.9-.9.9-2.9zM5.5 16.5l.8 2.3 2.3.8-2.3.8-.8 2.3-.8-2.3-2.3-.8 2.3-.8.8-2.3zm13 0l.8 2.3 2.3.8-2.3.8-.8 2.3-.8-2.3-2.3-.8 2.3-.8.8-2.3z"/></svg>
+              </span>
+              <span class="font-display text-2xl font-extrabold tracking-tight leading-none">FROST<span class="text-ice">ONIA</span></span>
+            </a>
+            <p class="mt-4 max-w-xs text-sm text-cream/60">Frozen food premium dengan rantai dingin -18&deg;C. Potong waktu masak, bukan kualitas.</p>
+            <div class="mt-6 flex gap-2.5">
+              <a href="#" aria-label="Instagram" class="grid size-10 place-items-center rounded-full border border-white/15 text-cream transition-colors hover:border-ice hover:bg-ice hover:text-ink">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-4.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01" stroke-linecap="round"/></svg>
+              </a>
+              <a href="#" aria-label="TikTok" class="grid size-10 place-items-center rounded-full border border-white/15 text-cream transition-colors hover:border-ice hover:bg-ice hover:text-ink">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-4.5"><path d="M16.5 3c.3 2.2 1.6 3.7 3.9 4v3.1c-1.5 0-2.8-.4-3.9-1.1v6q0 .15-.1 1.2a4.9 4.9 0 0 1-4.9 4.3 5 5 0 0 1-3.6-8.6A4.9 4.9 0 0 1 12.7 11c.3 0 .6 0 .9-.1v3.2a2 2 0 0 0-2.5 1.2 2.1 2.1 0 0 0 3.9 1.3V3h1.5z"/></svg>
+              </a>
+              <a href="#" aria-label="WhatsApp" class="grid size-10 place-items-center rounded-full border border-white/15 text-cream transition-colors hover:border-ice hover:bg-ice hover:text-ink">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-4.5"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-3-.2-.3A8 8 0 1 1 12 20zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7.9-.1.2-.3.2-.5.1a6.4 6.4 0 0 1-2-1.2 7.5 7.5 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.3-.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.5 1 2.6c.1.2 1.8 2.7 4.3 3.8 2.5 1.1 2.5.7 3 .7.4-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1-.1-.1-.2-.2-.5-.3z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="font-display text-lg font-extrabold">Navigasi</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-cream/60">
+              <li><a href="#beranda" class="hover:text-ice transition-colors">Beranda</a></li>
+              <li><a href="#katalog" class="hover:text-ice transition-colors">Katalog</a></li>
+              <li><a href="#kategori" class="hover:text-ice transition-colors">Kategori</a></li>
+              <li><a href="#tentang" class="hover:text-ice transition-colors">Tentang</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-display text-lg font-extrabold">Bantuan</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-cream/60">
+              <li><a href="#" class="hover:text-ice transition-colors">Cara Order</a></li>
+              <li><a href="#" class="hover:text-ice transition-colors">Kebijakan Retur</a></li>
+              <li><a href="#" class="hover:text-ice transition-colors">Lacak Pesanan</a></li>
+              <li><a href="#" class="hover:text-ice transition-colors">Mitra & Reseller</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-display text-lg font-extrabold">Kontak Kami</h3>
+            <ul class="mt-4 space-y-3 text-sm text-cream/60">
+              <li class="flex items-start gap-3"><span class="mt-0.5 text-ice">&#9742;</span> <span>0812-3456-7890 (WA)</span></li>
+              <li class="flex items-start gap-3"><span class="mt-0.5 text-ice">&#9993;</span> <span>halo@frostonia.id</span></li>
+              <li class="flex items-start gap-3"><span class="mt-0.5 text-ice">&#8962;</span> <span>Jl. Cihanjuang Indah No. 23,<br />Bandung, Jawa Barat</span></li>
+              <li class="flex items-start gap-3"><span class="mt-0.5 text-ice">&#9200;</span> <span>Senin - Sabtu, 07.00 - 17.00 WIB</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-cream/40 sm:flex-row">
+          <p>&copy; 2026 FROSTONIA. Dibuat dengan dingin di Bandung.</p>
+          <div class="flex gap-2">
+            <span class="rounded-full border border-white/15 px-3 py-1">Halal MUI</span>
+            <span class="rounded-full border border-white/15 px-3 py-1">ISO 22000</span>
+            <span class="rounded-full border border-white/15 px-3 py-1">Cold Chain</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/main.js" defer></script>
+  </body>
+</html>
